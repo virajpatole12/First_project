@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INVESTORAX - Bridge the Gap Between Unemployment and Opportunity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>INVESTORAX</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#browse" class="nav-link" data-section="browse">Browse</a></li>
+                <li><a href="#subscription" class="nav-link" data-section="subscription">Buy Subscription</a></li>
+                <li><a href="#blogs" class="nav-link" data-section="blogs">Blogs</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="home-container">
+                <div class="centered-content">
+                    <div class="motto-section">
+                        <div class="motto-container">
+                            <h1 class="motto">
+                                <span class="motto-line-1">Together, we can bridge the gap</span>
+                                <span class="motto-line-2">Between Unemployment and Opportunity.</span>
+                            </h1>
+                        </div>
+                    </div>
+                    
+                    <div class="headline-section">
+                        <h2 class="main-headline">
+                            Have a <span class="gradient-text">groundbreaking idea</span> but lacking the funds? 
+                            Or maybe you have <span class="gradient-text">capital</span> but no execution team? 
+                            <span class="highlight-text">Investorax connects dreamers and doers</span>—so you never have to choose between vision and resources.
+                        </h2>
+                    </div>
+
+                    <div class="overview-text">
+                        <p>Get equity and front row seats to innovative ideas and startups you love—for as little as ₹100.</p>
+                    </div>
+
+                    <div class="what-we-offer">
+                        <h3>What we offer?</h3>
+                        <ul class="offer-list">
+                            <li><i class="fas fa-store"></i> <strong>A digital marketplace to buy or sell ideas.</strong></li>
+                            <li><i class="fas fa-handshake"></i> Direct connection between visionary entrepreneurs and potential investors.</li>
+                            <li><i class="fas fa-user-tie"></i> Personalized profile creation, to showcase expertise, track record, or ideas.</li>
+                            <li><i class="fas fa-tools"></i> Easy-to-use tools for posting, searching, and communicating with like-minded innovators.</li>
+                            <li><i class="fas fa-seedling"></i> A productive mindset and collaborative ecosystem, empowering people to grow and succeed together.</li>
+                        </ul>
+                    </div>
+
+                    <div class="cta-buttons">
+                        <button class="cta-btn primary">Join INVESTORAX</button>
+                        <button class="cta-btn secondary">Explore Ideas</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Browse Section -->
+        <section id="browse" class="section">
+            <div class="browse-header">
+                <h2>Browse Ideas</h2>
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search ideas by keywords or niches..." class="search-input">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+
+            <div class="ideas-grid" id="ideasGrid">
+                <!-- Ideas will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Subscription Section -->
+        <section id="subscription" class="section">
+            <div class="subscription-container">
+                <h2>Choose Your Plan</h2>
+                <div class="plan-card featured">
+                    <div class="plan-header">
+                        <h3>PRO Subscription</h3>
+                        <div class="price">
+                            <span class="currency">₹</span>
+                            <span class="amount">399</span>
+                            <span class="period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-infinity"></i> Unlimited surfing</li>
+                        <li><i class="fas fa-check-circle"></i> Verified profile tick</li>
+                        <li><i class="fas fa-rocket"></i> Post boost</li>
+                        <li><i class="fas fa-star"></i> Priority support</li>
+                        <li><i class="fas fa-chart-line"></i> Advanced analytics</li>
+                    </ul>
+                    <button class="buy-now-btn">Buy Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blogs Section -->
+        <section id="blogs" class="section">
+            <div class="blogs-container">
+                <h2>Latest Posts</h2>
+                <div class="blogs-grid" id="blogsGrid">
+                    <!-- Blog posts will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html> 
